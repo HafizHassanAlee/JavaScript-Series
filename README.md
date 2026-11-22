@@ -41,6 +41,7 @@ This is an actively growing repository. Topics, exercises, and projects will be 
 | Day 06 | Nested objects, accessing nested properties, adding/updating/deleting properties, object methods and object loops | Cinema Booking System development |
 | Day 07 | Object methods: `Object.keys()`, `Object.values()`, `Object.entries()`, adding/updating/deleting properties, and iterating with `for...in` | Student Profile Manager |
 | Day 08 | Arrays of objects, accessing and updating object properties inside arrays, searching records, loops, functions, conditions, and array methods | Student Records Management System |
+| Day 09 | Array methods (`forEach()`, `filter()`, `find()`, `map()`), callback functions, array iteration, adding objects with `push()`, updating object properties, loops, input validation and menu-driven programs | Product Inventory System |
 | Day 10 | JavaScript array methods: `find()`, `filter()`, `map()`, `some()` and `every()` | Inventory Analyzer |
 | Day 11 | Practice with array methods, callback parameters, searching products, checking conditions, and chaining `filter()` with `map()` | Array Methods Exercises |
 
@@ -49,6 +50,28 @@ This is an actively growing repository. Topics, exercises, and projects will be 
 ## 🛠️ Projects & Practical Applications
 
 I believe programming becomes clearer when concepts are applied to practical problems. These projects are developed alongside my daily learning.
+
+### 0.4. 📦 Product Inventory System — Day 09
+
+A menu-driven, console-based inventory management application built with an array of product objects. The program lets a user inspect products, search the inventory, calculate stock value, and manage product records.
+
+**Features implemented:**
+- Display all products using `forEach()`.
+- Display only products that are currently in stock using `filter()`.
+- Search for a product by name using `find()` (case-insensitive).
+- Display products with a price greater than Rs. 5,000 using `filter()`.
+- Create and display a separate array of product names using `map()`.
+- Calculate the total inventory value by multiplying each product's price by its stock quantity.
+- Add a new product to the inventory using `push()`.
+- Find a product and update its stock quantity.
+- Validate product names, prices and stock values before adding or updating records.
+- Navigate all operations through a repeating menu using `while` and `switch`.
+
+**Concepts practised:** Arrays of objects, callback parameters, arrow functions, `forEach()`, `filter()`, `find()`, `map()`, `push()`, object property updates, loops, functions, conditions, `Number()`, `isNaN()`, string methods, and input validation.
+
+**Source files:**
+- [FSP-Product-Inventory.js](day9.js/FSP-Product-Inventory.js) — complete inventory application.
+- [array-methods.js](day9.js/array-methods.js) — additional practice with `map()`, `filter()`, and `find()`.
 
 ### 0.5. 📦 Inventory Analyzer — Day 10
 
