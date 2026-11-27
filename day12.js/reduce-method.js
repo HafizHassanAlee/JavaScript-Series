@@ -1,0 +1,13 @@
+let products = [
+    { id: 1, name: "Laptop", price: 80000, quantity: 2 },
+    { id: 2, name: "Mouse", price: 1500, quantity: 5 },
+    { id: 3, name: "Keyboard", price: 3000, quantity: 3 },
+    { id: 4, name: "Monitor", price: 25000, quantity: 2 },
+    { id: 5, name: "Headphones", price: 5000, quantity: 4 }
+];
+
+let numbers = [10, 20, 30, 40, 50];
+
+let total = numbers.reduce((acc, current) => acc + current );
+
+console.log(total)
