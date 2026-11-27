@@ -11,3 +11,17 @@ let numbers = [10, 20, 30, 40, 50];
 let total = numbers.reduce((acc, current) => acc + current );
 
 console.log(total)
+
+let totalPrice = products.reduce((acc, product) => {
+    return acc + product.price;
+}, 0);
+
+let averagePrice = totalPrice / products.length;
+
+console.log("Average Product Price:", averagePrice);
+
+let totalStock = products.reduce((acc, product) => {
+    return acc + product.quantity;
+}, 0);
+
+console.log("Total Available Stock:", totalStock);
