@@ -25,3 +25,14 @@ let totalStock = products.reduce((acc, product) => {
 }, 0);
 
 console.log("Total Available Stock:", totalStock);
+
+let mostExpensive = products.reduce((acc, product) => {
+    if (product.price > acc.price) {
+        return product;
+    }
+    else {
+        return acc;
+    }
+});
+
+console.log("Most Expensive Product:", mostExpensive);
