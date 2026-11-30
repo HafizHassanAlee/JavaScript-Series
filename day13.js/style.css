@@ -4,11 +4,29 @@
     text-decoration: dotted;
 }
 
+body {
+    background-color: aquamarine;
+}
+
 .para {
     font-size: 25px;
     color: green;
 }
 
-.button {
-    color: rgb(9, 81, 57);
+.button1 {
+    color: rgb(232, 232, 232);
+    background-color: rgb(169, 5, 5);
+    font-size: 30px;
+}
+
+.button2 {
+    color: rgb(232, 232, 232);
+    background-color: rgb(8, 72, 5);
+    font-size: 30px;
+}
+
+.button3 {
+    color: rgb(232, 232, 232);
+    background-color: rgb(31, 5, 66);
+    font-size: 30px;
 }
