@@ -1,0 +1,157 @@
+* {
+  box-sizing: border-box;
+}
+
+/* 1. Body */
+body {
+  margin: 0;
+  padding: 24px;
+  font-family: "Segoe UI", Roboto, Arial, sans-serif;
+  background-color: #f4f6f9;
+  color: #1f2937;
+}
+
+/* 2. Header */
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: #ffffff;
+  padding: 16px 24px;
+  margin-bottom: 24px;
+  border-radius: 10px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.06);
+}
+
+header h2 {
+  margin: 0;
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: #111827;
+  letter-spacing: 0.3px;
+}
+
+h1 {
+  margin: 0 0 16px 0;
+  font-size: 1.25rem;
+  font-weight: 600;
+  color: #374151;
+}
+
+/* 3. Statistics section */
+section {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 16px;
+  margin-bottom: 24px;
+}
+
+section h1 {
+  flex: 1;
+  margin: 0;
+  padding: 18px 20px;
+  font-size: 1rem;
+  font-weight: 600;
+  border-radius: 10px;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.05);
+}
+
+#TotalTasks {
+  background-color: #e0f2fe;
+  color: #0369a1;
+}
+
+#TasksDone {
+  background-color: #dcfce7;
+  color: #15803d;
+}
+
+#TasksPending {
+  background-color: #fef3c7;
+  color: #b45309;
+}
+
+/* 4. Task input */
+#taskInput {
+  width: 100%;
+  padding: 12px 16px;
+  margin-bottom: 14px;
+  font-size: 1rem;
+  font-family: inherit;
+  border: 1px solid #cbd5e1;
+  border-radius: 8px;
+  background-color: #ffffff;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.04);
+}
+
+/* 5. Buttons */
+button {
+  padding: 10px 18px;
+  margin-right: 10px;
+  margin-bottom: 20px;
+  font-size: 0.95rem;
+  font-weight: 600;
+  font-family: inherit;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+#addTask {
+  background-color: #2563eb;
+  color: #ffffff;
+  box-shadow: 0 2px 6px rgba(37, 99, 235, 0.25);
+}
+
+#addTask:hover {
+  background-color: #1d4ed8;
+}
+
+#clearCompleted {
+  background-color: #e5e7eb;
+  color: #1f2937;
+}
+
+#clearCompleted:hover {
+  background-color: #d1d5db;
+}
+
+/* 6. Task list */
+#tasksList {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+#tasksList li {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 12px 16px;
+  background-color: #ffffff;
+  border-radius: 8px;
+  box-shadow: 0 1px 4px rgba(0, 0, 0, 0.05);
+}
+
+#tasksList li:hover {
+  background-color: #f9fafb;
+}
+
+@media (max-width: 600px) {
+  body {
+    padding: 12px;
+  }
+
+  section {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  button {
+    width: 100%;
+  }
+}
