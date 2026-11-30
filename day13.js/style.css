@@ -3,3 +3,12 @@
     color: blue;
     text-decoration: dotted;
 }
+
+.para {
+    font-size: 25px;
+    color: green;
+}
+
+.button {
+    color: rgb(9, 81, 57);
+}
