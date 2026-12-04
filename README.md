@@ -44,6 +44,7 @@ This is an actively growing repository. Topics, exercises, and projects will be 
 | Day 09 | Array methods (`forEach()`, `filter()`, `find()`, `map()`), callback functions, array iteration, adding objects with `push()`, updating object properties, loops, input validation and menu-driven programs | Product Inventory System |
 | Day 10 | JavaScript array methods: `find()`, `filter()`, `map()`, `some()` and `every()` | Inventory Analyzer |
 | Day 11 | Practice with array methods, callback parameters, searching products, checking conditions, and chaining `filter()` with `map()` | Array Methods Exercises |
+| Day 12 | Modern JavaScript: arrow functions, object and array destructuring, default values, rest and spread syntax, ES modules (`import` / `export`) | Modern JavaScript Practice |
 
 > **Learning in progress:** This roadmap will be updated as new lessons and projects are completed.
 
@@ -102,6 +103,30 @@ A focused practice file to strengthen understanding of JavaScript array methods 
 **Concepts practised:** Callback parameters, arrow functions, return values, boolean results, `find()`, `some()`, `every()`, `filter()`, `map()`, and method chaining.
 
 **Source:** [array-methods.js](day11.js/array-methods.js)
+
+### 0.7. ⚡ Modern JavaScript — Day 12
+
+A practical introduction to modern JavaScript syntax and reusable code with ES modules.
+
+**Topics practised:**
+- Write concise arrow functions, including single-parameter and multi-parameter forms.
+- Extract values from objects and arrays using destructuring.
+- Use default values while destructuring.
+- Collect remaining array values with rest syntax (`...`).
+- Copy and combine arrays and objects with spread syntax (`...`).
+- Export reusable functions and constants from a module.
+- Import named and default exports into another file.
+
+**Source files:**
+- [modern-javascript.mjs](day12.js/modern-javascript.mjs) — main practice file.
+- [helpers.mjs](day12.js/helpers.mjs) — reusable named and default exports.
+
+**Run with Node.js:**
+```bash
+node day12.js/modern-javascript.mjs
+```
+
+**Note:** These files use the `.mjs` extension so Node.js treats them as ES modules without changing the module configuration for the repository's older CommonJS practice files.
 
 ### 0. 🧑‍🎓 Student Records Management System — Day 08
 
